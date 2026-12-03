@@ -1,0 +1,102 @@
+[
+  {
+    "id": "IOC-TEST-001",
+    "value": "4118bf83c0dd4ee1d523ca75cf5940e90bca0f6fa532069b33e0f019207a4314",
+    "type": "hash",
+    "source": "CyberTriage Synthetic Corpus v1",
+    "status": "TEST INDICATOR",
+    "category": "File Integrity / Known Test Hash",
+    "description": "Synthetic SHA-256 test signature matching the demo auth_log.txt sample evidence file.",
+    "recommendedAction": "Confirm acquisition source of auth_log.txt and cross-check authentication events against host baseline."
+  },
+  {
+    "id": "IOC-TEST-002",
+    "value": "192.0.2.44",
+    "type": "ip",
+    "source": "RFC 5737 Documentation Range",
+    "status": "TEST INDICATOR",
+    "category": "Network / C2 Simulation",
+    "description": "Synthetic documentation-range IPv4 (192.0.2.0/24 TEST-NET-1) simulating an external command callback endpoint.",
+    "recommendedAction": "Inspect outbound network connections and firewall logs around the recorded original event timestamp."
+  },
+  {
+    "id": "IOC-TEST-003",
+    "value": "198.51.100.77",
+    "type": "ip",
+    "source": "RFC 5737 Documentation Range",
+    "status": "TEST INDICATOR",
+    "category": "Network / Authentication",
+    "description": "Synthetic documentation-range IPv4 (198.51.100.0/24 TEST-NET-2) simulating repeated remote login attempts.",
+    "recommendedAction": "Review authentication source logs, affected user accounts, and enforce temporary access controls if unauthorized."
+  },
+  {
+    "id": "IOC-TEST-004",
+    "value": "203.0.113.19",
+    "type": "ip",
+    "source": "RFC 5737 Documentation Range",
+    "status": "VERIFIED EXTERNAL",
+    "category": "Network / Exfiltration Test",
+    "description": "Synthetic documentation-range IPv4 (203.0.113.0/24 TEST-NET-3) marked as a verified test external relay.",
+    "recommendedAction": "Verify authorized transfer tickets for this destination and inspect payload volume."
+  },
+  {
+    "id": "IOC-TEST-005",
+    "value": "c2-sync.test",
+    "type": "domain",
+    "source": "RFC 2606 Reserved Test TLD",
+    "status": "TEST INDICATOR",
+    "category": "DNS / Beacon Simulation",
+    "description": "Reserved .test domain simulating periodic beacon resolution in synthetic telemetry.",
+    "recommendedAction": "Correlate DNS queries with originating process IDs and command-line arguments."
+  },
+  {
+    "id": "IOC-TEST-006",
+    "value": "exfil-staging.example",
+    "type": "domain",
+    "source": "RFC 2606 Reserved Example TLD",
+    "status": "TEST INDICATOR",
+    "category": "DNS / Data Staging",
+    "description": "Reserved .example domain representing a simulated staging endpoint.",
+    "recommendedAction": "Audit archive creation or outbound transfer activity preceding the DNS lookup."
+  },
+  {
+    "id": "IOC-TEST-007",
+    "value": "telemetry-relay.example.com",
+    "type": "domain",
+    "source": "RFC 2606 Example Domain",
+    "status": "VERIFIED EXTERNAL",
+    "category": "Network / External Relay",
+    "description": "Example.com subdomain used in synthetic application logs to test domain IOC matching.",
+    "recommendedAction": "Confirm whether application webhook configuration permits relay to this host."
+  },
+  {
+    "id": "IOC-TEST-008",
+    "value": "SYNTH_CREDENTIAL_DUMP_ATTEMPT",
+    "type": "event_label",
+    "source": "CyberTriage Synthetic Rulebook",
+    "status": "TEST INDICATOR",
+    "category": "Credential Access",
+    "description": "Synthetic event label indicating simulated credential store access or memory dump attempt.",
+    "recommendedAction": "Isolate test host session, inspect process parent-child tree, and rotate affected test credentials."
+  },
+  {
+    "id": "IOC-TEST-009",
+    "value": "SYNTH_BEACON_CALLBACK",
+    "type": "event_label",
+    "source": "CyberTriage Synthetic Rulebook",
+    "status": "TEST INDICATOR",
+    "category": "Command and Control",
+    "description": "Synthetic event label simulating periodic outbound command-and-control heartbeat.",
+    "recommendedAction": "Review network session cadence and terminate unapproved background tasks."
+  },
+  {
+    "id": "IOC-TEST-010",
+    "value": "SYNTH_PRIVILEGE_ESCALATION_TEST",
+    "type": "event_label",
+    "source": "CyberTriage Synthetic Rulebook",
+    "status": "TEST INDICATOR",
+    "category": "Privilege Escalation",
+    "description": "Synthetic event label indicating simulated elevation of privileges.",
+    "recommendedAction": "Validate sudo/admin elevation audit records and verify authorized change window."
+  }
+]

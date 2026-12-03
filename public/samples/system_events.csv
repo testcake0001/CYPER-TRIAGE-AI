@@ -1,0 +1,8 @@
+timestamp,host,user,event_label,process,src_ip,dst_ip,dst_domain,status,details
+2026-12-01T08:12:04Z,WS-FIN-04,j.smith,USER_LOGIN_SUCCESS,sshd,10.0.12.15,,,OK,Interactive session opened on workstation
+2026-12-01T08:15:30Z,WS-FIN-04,j.smith,PROCESS_START,powershell.exe,10.0.12.15,,,OK,User launched administrative shell
+2026-12-01T08:18:45Z,WS-FIN-04,svc_backup,SYNTH_CREDENTIAL_DUMP_ATTEMPT,lsass_sim.exe,10.0.12.15,192.0.2.44,c2-sync.test,ALERT,Synthetic simulated credential memory read event
+2026-12-01T08:19:10Z,WS-FIN-04,svc_backup,SYNTH_CREDENTIAL_DUMP_ATTEMPT,lsass_sim.exe,10.0.12.15,192.0.2.44,c2-sync.test,ALERT,Repeated synthetic credential access check
+2026-12-01T08:21:00Z,WS-FIN-04,svc_backup,SYNTH_BEACON_CALLBACK,beacon_agent.exe,10.0.12.15,192.0.2.44,c2-sync.test,ALERT,Synthetic periodic beacon heartbeat to documentation test IP
+2026-12-01T08:24:12Z,WS-FIN-04,svc_backup,SYNTH_PRIVILEGE_ESCALATION_TEST,sudo_sim,10.0.12.15,,,ALERT,Synthetic privilege escalation marker
+2026-12-01T08:30:00Z,SRV-APP-02,system,BACKUP_COMPLETE,tar,10.0.10.5,,,OK,Scheduled nightly backup completed

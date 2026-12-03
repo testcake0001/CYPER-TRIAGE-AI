@@ -1,0 +1,43 @@
+{
+  "dataset": "SYNTHETIC_DEMO_CASE_2026_001",
+  "generated_by": "CyberTriage AI Sample Generator",
+  "events": [
+    {
+      "timestamp": "2026-12-01T09:01:12Z",
+      "host": "APP-GW-01",
+      "user": "api_service",
+      "event_label": "SERVICE_STARTUP",
+      "message": "Synthetic application gateway started normally."
+    },
+    {
+      "timestamp": 1796115780,
+      "host": "APP-GW-01",
+      "user": "api_service",
+      "event_label": "SYNTH_BEACON_CALLBACK",
+      "dst_ip": "203.0.113.19",
+      "dst_domain": "telemetry-relay.example.com",
+      "message": "Synthetic outbound relay callback to example.com test domain and RFC5737 IP."
+    },
+    {
+      "timestamp": "2026-12-01 09:05:44",
+      "host": "APP-GW-01",
+      "user": "deploy_bot",
+      "event_label": "SYNTH_EXFIL_STAGING",
+      "dst_domain": "exfil-staging.example",
+      "message": "Synthetic archive staging DNS query to reserved .example domain."
+    },
+    {
+      "timestamp": "2026-12-01T09:10:02Z",
+      "host": "APP-GW-01",
+      "user": "api_service",
+      "event_label": "HEALTH_CHECK_OK",
+      "message": "Routine synthetic liveness probe passed."
+    },
+    {
+      "timestamp": "",
+      "event_label": "SYNTH_BEACON_CALLBACK",
+      "dst_domain": "c2-sync.test",
+      "message": "Malformed synthetic telemetry row missing timestamp and host metadata."
+    }
+  ]
+}

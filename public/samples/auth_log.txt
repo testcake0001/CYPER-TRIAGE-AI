@@ -1,0 +1,6 @@
+2026-12-01 07:55:01 host=AUTH-DC-01 user=a.patel src=10.0.8.21 event=AUTH_SUCCESS status=OK msg="Synthetic normal directory authentication"
+2026-12-01 07:58:19 host=AUTH-DC-01 user=svc_backup src=198.51.100.77 event=SYNTH_FAILED_AUTH_BURST status=WARN msg="Synthetic failed login attempt from documentation range IP"
+2026-12-01 07:58:24 host=AUTH-DC-01 user=svc_backup src=198.51.100.77 event=SYNTH_FAILED_AUTH_BURST status=WARN msg="Synthetic failed login attempt from documentation range IP"
+2026-12-01 07:58:29 host=AUTH-DC-01 user=svc_backup src=198.51.100.77 event=SYNTH_FAILED_AUTH_BURST status=WARN msg="Synthetic failed login attempt from documentation range IP"
+2026-12-01 08:02:11 host=AUTH-DC-01 user=svc_backup src=198.51.100.77 event=SYNTH_PRIVILEGE_ESCALATION_TEST status=ALERT msg="Synthetic token elevation marker observed after login burst"
+2026-12-01 08:04:00 host=AUTH-DC-01 user=m.chen src=10.0.8.45 event=AUTH_SUCCESS status=OK msg="Synthetic normal user login"
